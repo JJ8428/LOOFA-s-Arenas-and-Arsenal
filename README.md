@@ -2,6 +2,7 @@
 **Created by LOOFA_luvr**  
 **A big thank you to GooseMazz for helping me with the art!**
 Sprite previews can be seen here: https://imgchest.com/p/92498q3zvyn
+Steam Workshop URL: https://steamcommunity.com/sharedfiles/filedetails/?id=3831872667
 
 <table>
   <tr>
