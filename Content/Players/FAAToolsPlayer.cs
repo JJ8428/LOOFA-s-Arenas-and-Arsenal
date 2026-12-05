@@ -68,7 +68,7 @@ namespace FoopaArenaArsenal.Content.Players
             BestPickItem = null;
             BestHammerItem = null;
 
-            Item[][] inventories = { Player.inventory, Player.bank.item, Player.bank2.item };
+            Item[][] inventories = { Player.inventory, Player.bank.item, Player.bank2.item, Player.bank3.item, Player.bank4.item };
 
             foreach (Item[] inventory in inventories)
             {

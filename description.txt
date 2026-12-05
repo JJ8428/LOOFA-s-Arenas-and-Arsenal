@@ -1,52 +1,60 @@
 ------- LOOFA's Arenas and Arsenal -------
 by LOOFA_luvr
 
+A big thank you to GooseMazz for helping with the art!
+
+All code is publicly available at: https://github.com/JJ8428/LOOFA-s-Arenas-and-Arsenal
+
 There are plenty of mods that add tools that assist in tasks like mining, painting, placing blocks/walls, and building arenas. However, these mods never do it in a way that I consider balanced.
 
 This mod adds a variety of tools inspired by the Rubblemaker to address those exact tasks, whilst remaining (in my view at least) balanced and vanilla-esque.
 
-TOOLS & FEATIRES:
+TOOLS & FEATURES:
 
 1. Automatic Auto-Mattock (MK1 & MK2)
-    - Toggleable area mining pickaxes: MK1 (up to 5x5) and MK2 (up to 7x7).
-    - Speed dynamically normalizes per brush size to prevent broken mining rates.
-    - Pickaxe power matches the highest-tier pickaxe found in your Inventory, Piggy Bank, or Safe.
-    - Able to mine evil stone to streamline underground boss arena prep on FTW and difficult mods.
+  - Toggleable area mining pickaxes: MK1 (up to 5x5) and MK2 (up to 7x7).
+  - Tool speed and animation pacing dynamically normalize per brush size to prevent broken mining rates.
+  - Pickaxe power matches the highest-tier pickaxe found in your Inventory, Piggy Bank, Safe, Void Bag, and Defender's Forge.
+  - Able to mine evil stone to streamline underground boss arena prep on FTW and difficult seeds.
 2. Another Auto-Hammer (MK1 & MK2)
-    - Multi-tile wall-clearing hammers: MK1 (up to 5x5) and MK2 (up to 7x7).
-    - Power scales with your best inventory/piggy bank/safe hammer.
-    - 1x1 mode safely retains the ability to smash Demon Altars, Shadow Orbs, and Crimson Hearts. Sloping behavior moved to dedicated tools.
+  - Multi-tile wall-clearing hammers: MK1 (up to 5x5) and MK2 (up to 7x7) with balanced animation pacing.
+  - Power scales with your best inventory/piggy bank/safe/void-bag/defender's-forge hammer.
+  - 1x1 mode safely retains the ability to smash Demon Altars, Shadow Orbs, and Crimson Hearts. Sloping behavior moved to dedicated tools.
 3. Tile Pounder
-    - Multi-block sloper and terrain shaper (1x1 to 7x7).
-    - Cycles slopes with dedicated presets that mirror natural world-generation curves.
+  - Multi-block sloper and terrain shaper (1x1 to 7x7).
+  - Cycles slopes with dedicated presets that mirror natural world-generation curves.
 4. Tile FAA-bricator & Wall FAA-bricator
-    - Mass-placement tools for blocks and walls across 1x1, 3x3, and 5x5 areas.
-    - Full compatibility with Block Swap and auto-paint settings.
+  - Mass-placement tools for blocks and walls across 1x1, 3x3, and 5x5 areas with tuned animation speeds.
+  - Full compatibility with Block Swap and auto-paint settings.
 5. Swiss Painter Brush / Roller / Scraper (MK1 & MK2)
-    - Multi-tile painting and scraping across 1x1, 3x3, and 5x5 sizes.
-    - Available across MK1 and MK2 progression tiers.
+  - Multi-tile painting and scraping across 1x1, 3x3, and 5x5 sizes.
+  - Available across MK1 and MK2 progression tiers.
 6. XL Bottomless Buckets & Absorbent Sponges
-    - Area placement and liquid drainage in 1x1, 3x3, and 5x5 sweeps.
-    - Available for Water, Lava, Honey, and Shimmer.
-    - Includes the XL Ultra Absorbent Sponge and XL Bottomless Omni-Bucket (cycles all 4 liquids).
+  - Area placement and liquid drainage in 1x1, 3x3, and 5x5 sweeps.
+  - Available for Water, Lava, Honey, and Shimmer.
+  - Includes the XL Ultra Absorbent Sponge and XL Bottomless Omni-Bucket (cycles all 4 liquids).
 7. Improved Actuation Rod
-    - Actuate blocks across 1x1, 3x3, 5x5, and 7x7 areas using actuators.
-    - Secondary 1x1 mode allows actuator-free toggling.
+  - Actuate blocks across 1x1, 3x3, 5x5, and 7x7 areas using actuators.
+  - Secondary 1x1 mode allows actuator-free toggling.
 8. The Proper Design
-    - Rapidly builds arena scaffoldings and platforms (Left, Center, and Right variants).
-    - Places nearby buff stations and furniture directly from your inventory.
-    - Compatible with modded buff stations (e.g., Fargo's Omni Station) as well.
+  - Rapidly builds arena scaffoldings and platforms (Left, Center, and Right variants).
+  - Places nearby buff stations and furniture directly from your inventory.
+  - Compatible with modded buff stations (e.g., Fargo's Omni Station) as well.
 
-HOW TO OBTAIN:
+HOW TO OBTAIN (NPC SHOPS):
 
-All base tools are sold directly by the Goblin Tinkerer as your world progresses:
-    - Available Immediately: Automatic Auto-Mattock MK1, XL Bottomless Water Bucket & XL Super Absorbent Sponge, Another Auto-Hammer MK1, Swiss Army Brush MK1, Tile FAA-bricator MK1, Wall FAA-bricator MK1, Tile Pounder, and The Proper Design.
-    - Post-Skeletron: Improved Actuation Rod.
-    - Post-Queen Bee: XL Bottomless Honey Bucket & XL Honey Absorbent Sponge.
-    - Hardmode: XL Bottomless Lava Bucket & XL Lava Absorbent Sponge.
-    - Post-Moon Lord: XL Bottomless Shimmer Bucket.
-    - Higher tiers (MK2 variants, Omni-Bucket, Ultra Sponge) can be upgraded and crafted as you progress.
+Base tools are sold across thematic Town NPCs, unlocking naturally through boss milestones, Angler quests, or by owning the vanilla equivalent:
+- Merchant: Tile FAA-bricator & Wall FAA-bricator (Always available). XL Bottomless Water Bucket & XL Super Absorbent Sponge (Unlocks after defeating Eye of Cthulhu, completing 5 Angler quests, or having the vanilla equivalent in your inventory).
+- Demolitionist: Automatic Auto-Mattock MK1 & Another Auto-Hammer MK1 (Always available). XL Bottomless Lava Bucket & XL Lava Absorbent Sponge (Unlocks in Hardmode, after completing 15 Angler quests, or having the vanilla equivalent in your inventory).
+- Painter (Standard Shop): Swiss Painter Brush MK1 (Always available).
+- Goblin Tinkerer: The Proper Design & Tile Pounder (Always available).
+- Mechanic: Improved Actuation Rod (Always available).
+- Witch Doctor: XL Bottomless Honey Bucket & XL Honey Absorbent Sponge (Unlocks after defeating Queen Bee, completing 10 Angler quests, or having the vanilla equivalent in your inventory).
+- Wizard: XL Bottomless Shimmer Bucket (Unlocks after defeating Moon Lord).
+- Higher tiers (MK2 variants, Omni-Bucket, Ultra Sponge) can be upgraded and crafted as you progress.
 
-I have spent an unhealthy amoutn of time coding these items to have visual preview projections, Smart Cursor support, multiplayer synchronization, and world protection checks.
+SECRET READER DISCOUNT: Thank you for actually reading the mod description! Keep a vanilla Gravedigger's Shovel in your inventory when talking to any vendor for a 25% discount on all mod items.
 
-I do have plans to comeback and add small tweaks to a few items cursors or reworking a few features, but I just need to get a v1.0 released so I can move on with my life.
+I have spent an unhealthy amount of time coding these items to have visual preview projections, Smart Cursor support, multiplayer synchronization, and world protection checks.
+
+There are a few features I intend to add, such as access to other supposed random algorithm, but they require quite a lot of work for a very niche application.

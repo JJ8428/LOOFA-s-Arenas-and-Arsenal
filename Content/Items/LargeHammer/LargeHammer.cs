@@ -516,7 +516,7 @@ namespace FoopaArenaArsenal.Content.Items
                 $"{(faaPlayer.BestHammerItem != null ? faaPlayer.BestHammerItem.hammer : 70)}% hammer power\n" +
                 $"+{Item.tileBoost} range" +
                 $"\n{materialsLine}" +
-                "Traits scale with the strongest hammer in your inventory, piggy bank, and safe" +
+                "Traits scale with the strongest hammer in your inventory, piggy bank, safe, defender's forge, and void bag" +
                 $"\n{bestHammerLine}" +
                 "\nRight Click to toggle sweep size" // +
                 // $"\nAlt + Right Click to {(KillHiddenWalls ? "disable" : "enable")} destorying hidden walls"

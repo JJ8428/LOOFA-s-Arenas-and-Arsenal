@@ -367,7 +367,7 @@ namespace FoopaArenaArsenal.Content.Items
                 $"+{Item.tileBoost} range" +
                 $"\n{materialsLine}" +
                 $"{evilTilesLine}" +
-                "\nTraits scale with the strongest pickaxe in your inventory, piggy bank, and safe" +
+                "\nTraits scale with the strongest pickaxe in your inventory, piggy bank, safe, defender's forge, and void bag" +
                 $"\n{bestPickLine}" +
                 "\nIneffective in biomes that encourage navigation over destruction" +
                 "\nRight Click to toggle sweep size"

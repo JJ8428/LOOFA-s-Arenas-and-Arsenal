@@ -1,7 +1,7 @@
+// using FoopaArenaArsenal.Common.Systems;
 using FoopaArenaArsenal.Content.Players;
 using FoopaArenaArsenal.Content.Projectiles;
 using FoopaArenaArsenal.Content.Tiles;
-using FoopaArenaArsenal.Common.Systems;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
@@ -288,6 +288,11 @@ namespace FoopaArenaArsenal.Content.Items
                         continue;
 
                     int rolledIndex = favoritedWallIndices[Main.rand.Next(favoritedWallIndices.Count)];
+                    
+                    // float n = NoiseSystem.Noise.GetNoise(x, y);
+                    // float t = Math.Clamp((n * 1.4f + 1f) * 0.5f, 0f, 0.9999f);
+                    // int rolledIndex = favoritedWallIndices[(int)(t * favoritedWallIndices.Count)];
+
                     Item selectedStack = player.inventory[rolledIndex];
                     
                     if (selectedStack == null || selectedStack.IsAir || favoritedWallQuantities[rolledIndex] <= 0)

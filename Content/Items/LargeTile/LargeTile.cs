@@ -1,7 +1,7 @@
+// using FoopaArenaArsenal.Common.Systems;
 using FoopaArenaArsenal.Content.Players;
 using FoopaArenaArsenal.Content.Projectiles;
 using FoopaArenaArsenal.Content.Tiles;
-using FoopaArenaArsenal.Common.Systems;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
@@ -57,9 +57,9 @@ namespace FoopaArenaArsenal.Content.Items
         public void ApplyDynamicStats(Item item, Player player)
         {
             // float sweepPenalty = MathF.Pow(1f + (Penalty * SweepRadius), 2);
-            float sweepPenalty = 1f + (Penalty * (SweepRadius * 3.5f));
+            float sweepPenalty = 1f + (Penalty * (SweepRadius * 2.5f));
             item.useTime = Math.Max(1, (int)Math.Round(ToolSpeed * sweepPenalty * MathF.Pow(player.tileSpeed, 1f)));
-            item.useAnimation = (int)(10 * player.tileSpeed * sweepPenalty * .5f);
+            item.useAnimation = (int)(10 * player.tileSpeed * sweepPenalty);
         }
 
         public override void HoldItem(Player player)
@@ -278,6 +278,11 @@ namespace FoopaArenaArsenal.Content.Items
                         continue;
 
                     int rolledIndex = favoritedTileIndices[Main.rand.Next(favoritedTileIndices.Count)];
+
+                    // float n = PerlinNoiseSystem.Noise.GetNoise(x, y);
+                    // float t = Math.Clamp((n * 1.4f + 1f) * 0.5f, 0f, 0.9999f);
+                    // int rolledIndex = favoritedTileIndices[(int)(t * favoritedTileIndices.Count)];
+
                     Item selectedStack = player.inventory[rolledIndex];
 
                     if (selectedStack == null || selectedStack.IsAir || favoritedTileQuantities[rolledIndex] <= 0)
@@ -981,8 +986,8 @@ namespace FoopaArenaArsenal.Content.Items
         protected override string ItemName => "LargeTile11";
         protected override string Badge => "Bar31";
         protected override int SweepRadius => 0;
-        protected override float Penalty => 1f;
-        protected override int ToolSpeed => 3;
+        protected override float Penalty => .25f;
+        protected override int ToolSpeed => 4;
         protected override ModItem ChangeInto => ModContent.GetInstance<LargeTile12>();
         protected override int BonusRange => 12;
         protected override int Rarity => ItemRarityID.Blue;
@@ -997,8 +1002,8 @@ namespace FoopaArenaArsenal.Content.Items
         protected override string ItemName => "LargeTile12";
         protected override string Badge => "Bar32";
         protected override int SweepRadius => 1;
-        protected override float Penalty => 1f;
-        protected override int ToolSpeed => 3;
+        protected override float Penalty => .25f;
+        protected override int ToolSpeed => 4;
         protected override ModItem ChangeInto => ModContent.GetInstance<LargeTile13>();
         protected override int BonusRange => 12;
         protected override int Rarity => ItemRarityID.Blue;
@@ -1013,8 +1018,8 @@ namespace FoopaArenaArsenal.Content.Items
         protected override string ItemName => "LargeTile13";
         protected override string Badge => "Bar33";
         protected override int SweepRadius => 2;
-        protected override float Penalty => 1f;
-        protected override int ToolSpeed => 3;
+        protected override float Penalty => .25f;
+        protected override int ToolSpeed => 4;
         protected override ModItem ChangeInto => ModContent.GetInstance<LargeTile11>();
         protected override int BonusRange => 12;
         protected override int Rarity => ItemRarityID.Blue;

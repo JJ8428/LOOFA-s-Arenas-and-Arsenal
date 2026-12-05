@@ -1,41 +1,57 @@
 [h1]LOOFA's Arenas and Arsenal[/h1]
 [b]Created by LOOFA_luvr[/b]
+[b]A big thank you to GooseMazz for helping me with the art![/b]
+
+[img]https://cdn.imgchest.com/files/e3e209f8345d.gif[/img]
+[img]https://cdn.imgchest.com/files/592dbe746741.gif[/img]
+[img]https://cdn.imgchest.com/files/0528d65e51f0.gif[/img]
+[img]https://cdn.imgchest.com/files/b913dab3bc62.gif[/img]
+[img]https://cdn.imgchest.com/files/42840946f3c2.gif[/img]
+[img]https://cdn.imgchest.com/files/0efd121fef14.gif[/img]
+
+All code is publicly available at: https://github.com/JJ8428/LOOFA-s-Arenas-and-Arsenal
 
 Many utility mods add tools to accelerate mining, building, and arena setup, but few do so with vanilla progression and balance in mind. 
 
 [b]LOOFA's Arenas and Arsenal[/b] introduces a Rubblemaker-inspired suite of tools designed to remove tedious building grind while staying firmly rooted in vanilla-esque pacing.
 
-[h2]How to Obtain (Goblin Tinkerer)[/h2]
-All base tools are purchased directly from the [b]Goblin Tinkerer[/b], unlocking naturally alongside your game progression:
-
+[h2]How to Obtain (NPC Shops)[/h2]
+Base tools are distributed across thematic Town NPCs, unlocking naturally through boss milestones, Angler quests, or by owning the vanilla equivalent:
 [list]
-[*] [b]Always Available:[/b] Automatic Auto-Mattock MK1, Another Auto-Hammer MK1, XL Bottomless Water Bucket & XL Super Absorbent Sponge, Swiss Painter Brush MK1, Tile FAA-bricator, Wall FAA-bricator, Tile Pounder, The Proper Design.
-[*] [b]Defeat Skeletron:[/b] Improved Actuation Rod.
-[*] [b]Defeat Queen Bee:[/b] XL Bottomless Honey Bucket & XL Honey Absorbent Sponge.
-[*] [b]Hardmode:[/b] XL Bottomless Lava Bucket & XL Lava Absorbent Sponge.
-[*] [b]Defeat Moon Lord:[/b] XL Bottomless Shimmer Bucket.
+[*] [b]Merchant:[/b] Tile FAA-bricator & Wall FAA-bricator (Always available). XL Bottomless Water Bucket & XL Super Absorbent Sponge (Unlocks after defeating Eye of Cthulhu, completing 5 Angler quests, or having the vanilla equivalent in your inventory).
+[*] [b]Demolitionist:[/b] Automatic Auto-Mattock MK1 & Another Auto-Hammer MK1 (Always available). XL Bottomless Lava Bucket & XL Lava Absorbent Sponge (Unlocks in Hardmode, after completing 15 Angler quests, or having the vanilla equivalent in your inventory).
+[*] [b]Painter (Standard Shop):[/b] Swiss Painter Brush MK1 (Always available).
+[*] [b]Goblin Tinkerer:[/b] The Proper Design & Tile Pounder (Always available).
+[*] [b]Mechanic:[/b] Improved Actuation Rod (Always available).
+[*] [b]Witch Doctor:[/b] XL Bottomless Honey Bucket & XL Honey Absorbent Sponge (Unlocks after defeating Queen Bee, completing 10 Angler quests, or having the vanilla equivalent in your inventory).
+[*] [b]Wizard:[/b] XL Bottomless Shimmer Bucket (Unlocks after defeating Moon Lord).
 [*] [i]MK2 upgrades, Omni-Buckets, and Ultra Sponges are crafted as you advance through the game.[/i]
 [/list]
 
-[h2]Arsenal & Equipment[/h2]
+[b]Secret Reader Discount: Thank you for actually reading the mod description! Keep a vanilla Gravedigger's Shovel in your inventory when talking to any vendor for a 25% discount on all mod items.[/b]
 
+[h2]Arsenal & Equipment[/h2]
 [list]
-[*] [b]Automatic Auto-Mattock (MK1 & MK2):[/b] Multi-tile pickaxes with customizable brush sweeps: MK1 scales from 1x1 to 5x5, while MK2 reaches 7x7. Tool speed automatically balances with sweep size, while pickaxe power matches the strongest pickaxe in your Inventory, Piggy Bank, or Safe. Bypasses evil stone to simplify underground arena prep on FTW seeds.
-[*] [b]Another Auto-Hammer (MK1 & MK2):[/b] Wall-clearing hammers (MK1 up to 5x5, MK2 up to 7x7) that scale with your best owned hammer. Preserves 1x1 altar, heart, and orb breaking.
+[*] [b]Automatic Auto-Mattock (MK1 & MK2):[/b] Multi-tile pickaxes with customizable brush sweeps: MK1 scales from 1x1 to 5x5, while MK2 reaches 7x7. Tool speed and animation pacing automatically balance with sweep size, while pickaxe power matches the strongest pickaxe in your Inventory, Piggy Bank, or Safe. Bypasses evil stone to simplify underground arena prep on FTW seeds.
+[*] [b]Another Auto-Hammer (MK1 & MK2):[/b] Wall-clearing hammers (MK1 up to 5x5, MK2 up to 7x7) with balanced animation pacing that scale with your best owned hammer. Preserves 1x1 altar, heart, and orb breaking.
 [*] [b]Tile Pounder:[/b] Dedicated sloping and shaping across 1x1 to 7x7 areas. Includes natural terrain-matching presets.
-[*] [b]FAA-bricator Placers (Tile & Wall):[/b] Mass-place tiles and background walls in 1x1, 3x3, and 5x5 grids. Fully respects Block Swap and auto-paint.
+[*] [b]FAA-bricator Placers (Tile & Wall):[/b] Mass-place tiles and background walls in 1x1, 3x3, and 5x5 grids with tuned animation speeds. Fully respects Block Swap and auto-paint.
 [*] [b]Swiss Painter Suite:[/b] Dedicated Brush, Roller, and Scraper variants (MK1 & MK2) with 1x1, 3x3, and 5x5 brush sizes.
-[*] [b]XL Buckets & Sponges:[/b] 1x1 to 5x5 liquid pouring and drainage for Water, Lava, Honey, and Shimmer. Includes the [b]XL Bottomless Omni-Bucket[/b] (all 4 liquids combined) and the [b]XL Ultra Absorbant Sponge[/b].
+[*] [b]XL Buckets & Sponges:[/b] 1x1 to 5x5 liquid pouring and drainage for Water, Lava, Honey, and Shimmer. Includes the [b]XL Bottomless Omni-Bucket[/b] (all 4 liquids combined) and the [b]XL Ultra Absorbent Sponge[/b].
 [*] [b]Improved Actuation Rod:[/b] Actuate up to 7x7 areas using actuators, or toggle individual 1x1 tiles without consuming items.
 [*] [b]The Proper Design (Arena Builder):[/b] Directional arena builder (Left, Center, Right) that builds platforms and places buff stations straight from inventory. Fully compatible with infinite items like Fargo's Omni Station.
 [/list]
 
 [h2]Technical & Quality of Life[/h2]
-
 [list]
 [*] [b]Visual Previews:[/b] Custom visual preview projections for brushes, grids, and arena layouts.
 [*] [b]Multiplayer Friendly:[/b] Synchronized tile edits and state tracking for lag-free co-op play.
 [*] [b]Smart Cursor & World Safe:[/b] Compatible with Smart Cursor and respects tile/area protection systems.
 [/list]
 
-There are some tweaks I want to comeback and make, but the mod in its current state is good enough for its first relaase!
+There are a few features I intend to add, such as access to other supposed random algorithm, but they require quite a lot of work for a very niche application.
+
+[img]https://cdn.imgchest.com/files/e814f2f2d566.png[/img]
+
+[quote=tModLoader FoopaArenaArsenal]
+Developed By LOOFA_luvr[/quote]

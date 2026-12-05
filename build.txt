@@ -1,3 +1,4 @@
 displayName = LOOFA's Arenas and Arsenal
 author = LOOFA_luvr
-version = 1.0
+version = 1.2
+modTags = Quality of Life, Tools, Gameplay

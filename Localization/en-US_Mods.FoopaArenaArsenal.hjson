@@ -526,4 +526,15 @@ Projectiles: {
 	ArenaBuilderPreviewProj.DisplayName: Arena Builder Preview Proj
 }
 
-Conditions.FiveAnglerQuests: Mods.FoopaArenaArsenal.Conditions.FiveAnglerQuests
+Conditions: {
+	FiveAnglerQuests: Mods.FoopaArenaArsenal.Conditions.FiveAnglerQuests
+	WForAngler15: Mods.FoopaArenaArsenal.Conditions.WForAngler15
+	ECorAngler5: Mods.FoopaArenaArsenal.Conditions.ECorAngler5
+	QBorAngler10: Mods.FoopaArenaArsenal.Conditions.QBorAngler10
+	ECorAngler5orBottomlessWaterBucket: Mods.FoopaArenaArsenal.Conditions.ECorAngler5orBottomlessWaterBucket
+	ECorAngler5orBottomlessWaterSponge: Mods.FoopaArenaArsenal.Conditions.ECorAngler5orBottomlessWaterSponge
+	QBorAngler10orBottomlessHoneyBucket: Mods.FoopaArenaArsenal.Conditions.QBorAngler10orBottomlessHoneyBucket
+	QBorAngler10orBottomlessHoneySponge: Mods.FoopaArenaArsenal.Conditions.QBorAngler10orBottomlessHoneySponge
+	WForAngler15orBottomlessLavaBucket: Mods.FoopaArenaArsenal.Conditions.WForAngler15orBottomlessLavaBucket
+	WForAngler15orBottomlessLavaSponge: Mods.FoopaArenaArsenal.Conditions.WForAngler15orBottomlessLavaSponge
+}
